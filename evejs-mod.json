@@ -14,10 +14,11 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.5.3/evejs-mobile-tractor-enhancement-1.5.3.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.6.0/evejs-mobile-tractor-enhancement-1.6.0.zip"
     }
   ],
   "evejsVersions": [
+    "261130.2",
     "261126.2"
   ],
   "featured": false,
@@ -41,8 +42,8 @@
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
   "requiresRestart": true,
-  "sha256": "655d3a57e1df59847746320ec719781c212f3395c3cd91d3214b0e37c342a7dd",
-  "sizeBytes": 51523,
+  "sha256": "def7682f0547a4bc856735d3164a3370bf5e2163b12eef20036d5e00283985ef",
+  "sizeBytes": 51920,
   "tags": [
     "牵引",
     "打捞",
@@ -51,5 +52,5 @@
     "回收",
     "合同"
   ],
-  "version": "1.5.3"
+  "version": "1.6.0"
 }
